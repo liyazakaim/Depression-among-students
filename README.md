@@ -33,7 +33,7 @@ This project presents a comprehensive Exploratory Data Analysis (EDA). The objec
 
 ## Tools and Libraries
 * **Language:** Python 3.10+
-* **Environment:** Google Colab / Jupyter Notebook
+* **Environment:** Google Colab 
 * **Libraries:** `pandas`, `numpy`, `matplotlib`, `seaborn`
 
 ---
