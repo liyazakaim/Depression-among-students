@@ -53,7 +53,7 @@ This project presents a comprehensive Exploratory Data Analysis (EDA). The objec
 2. **Social Isolation & Single Status Correlate with Higher Depression:** Students without a friend circle report **34.35%** depression vs. **24.06%** for those with friends; `Single` students report **35.96%** depression compared to **11.54%** for students `In a Relationship`.
 3. **High-Achieving Burnout Phenomenon:** Depressed students in `Critical` health maintain a high mean CGPA (**3.39**), nearly matching the overall average (**3.41**), showing that academic GPA alone fails to identify students in severe distress.
 
-![key_findings.png
+![Key Findings][key_findings.png]
 ---
 
 ## How to Run
