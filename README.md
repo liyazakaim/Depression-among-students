@@ -1,7 +1,7 @@
 # Student Depression Detection — Exploratory Data Analysis (EDA)
 
 ## Project Overview
-This project presents a comprehensive Exploratory Data Analysis (EDA) conducted for the **Introduction to Data Science** course at **Sapir Academic College** (Department of Data Science). The objective is to investigate demographic, academic, social, financial, and health factors associated with depression among university students, test hypotheses critically, verify conclusion robustness, and derive evidence-based recommendations.
+This project presents a comprehensive Exploratory Data Analysis (EDA). The objective is to investigate demographic, academic, social, financial, and health factors associated with depression among university students, test hypotheses critically, verify conclusion robustness, and derive evidence-based recommendations.
 
 ### Core Research Questions
 1. **Academic Performance vs. Depression:** Is there a meaningful difference in `CGPA` between students experiencing depression and those who do not, and does this pattern hold across health subgroups?
