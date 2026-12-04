@@ -58,7 +58,7 @@ This project presents a comprehensive Exploratory Data Analysis (EDA). The objec
 
 ## How to Run
 1. download the project files:
-2. Open `analysis.ipynb` in **Google Colab** (or Jupyter Notebook).
+2. Open `eda_studentsdep.ipynb` in **Google Colab** (or Jupyter Notebook).
 3. Ensure `Student_Depression_Dataset.csv` is uploaded to the working directory in Colab (or mounted from `data/Student_Depression_Dataset.csv`).
 4. Install standard dependencies if running locally (`pip install pandas numpy matplotlib seaborn`) and run all cells sequentially (`Runtime -> Run all`).
 
